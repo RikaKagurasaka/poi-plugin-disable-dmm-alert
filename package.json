@@ -1,0 +1,56 @@
+{
+  "name": "poi-plugin-disable-dmm-alert",
+  "version": "0.0.1",
+  "description": "A poi plugin for disabling DMM alert",
+  "main": "index.es",
+  "scripts": {
+    "lint": "eslint .",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/RikaKagurasaka/poi-plugin-disable-dmm-alert.git"
+  },
+  "keywords": [
+    "poi-plugin",
+    "kancolle",
+    "dmm",
+    "alert",
+    "disable"
+  ],
+  "author": {
+    "name": "Rika Kagurasaka",
+    "url": "https://github.com/RikaKagurasaka"
+  },
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/RikaKagurasaka/poi-plugin-disable-dmm-alert/issues"
+  },
+  "homepage": "https://github.com/RikaKagurasaka/poi-plugin-disable-dmm-alert#readme",
+  "dependencies": {},
+  "peerDependencies": {
+    "react": ">=16.14.0",
+    "react-dom": ">=16.14.0",
+    "react-bootstrap": ">=0.32.4",
+    "react-i18next": ">=11.15.3"
+  },
+  "poiPlugin": {
+    "title": "Disable DMM Alert",
+    "description": "Disables the DMM alert for error `エラーが発生したため、ページ更新します。`. ",
+    "icon": "fa/certificate",
+    "priority": 100,
+    "apiVer": {
+      "7.99.99": "0.0.1"
+    },
+    "windowMode": false,
+    "realClose": true,
+    "link": "https://github.com/RikaKagurasaka/poi-plugin-disable-dmm-alert"
+  },
+  "engines": {
+    "node": ">=12.0.0",
+    "npm": ">=6.0.0"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}
